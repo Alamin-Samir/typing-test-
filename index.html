@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <textarea id="t" placeholder="Type here..." rows="4" cols="40"></textarea>
+<br>
+<button id="b">Check Speed</button>
+<p id="r"></p>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+$(function(){
+  $("#b").click(function(){
+    let c = $("#t").val().length;
+    $("#r").text("WPM: "+Math.round(c*6/5)+" | CPM: "+c*6);
+  });
+});
+</script>
+
+</body>
+</html>
